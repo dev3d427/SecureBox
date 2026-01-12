@@ -1,0 +1,12 @@
+Initial beta release
+
+Features:
+• File and text encryption (AES-256-GCM)
+• Password vault with SQLCipher
+• Private notes
+• TOTP/2FA authenticator
+• Password generator
+• QR code scanner
+• Private file sharing via Tor
+• App lock with PIN/biometrics
+• Encrypted backup with recovery phrase

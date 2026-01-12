@@ -1,0 +1,1 @@
+Privacy-focused security toolkit with encryption, password vault, and secure file sharing

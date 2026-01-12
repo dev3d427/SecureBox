@@ -1,0 +1,22 @@
+SecureBox is a privacy-focused security toolkit for Android that helps you protect your digital life.
+
+Features:
+• File Encryption - AES-256-GCM encryption for files of any size
+• Text Encryption - Encrypt messages and clipboard content
+• Password Vault - SQLCipher encrypted storage for passwords and API keys
+• Private Notes - Encrypted markdown notes with folder organization
+• 2FA/TOTP - Time-based one-time passwords (RFC 6238)
+• Password Generator - Customizable passwords with entropy analysis
+• QR Scanner - Scan and generate QR codes
+• Private Share - Anonymous file transfer via Tor hidden services
+• App Lock - PIN or biometric authentication
+• Backup & Recovery - Encrypted backups with 12-word recovery phrase
+
+Security:
+• AES-256-GCM with Argon2id key derivation
+• RSA-4096 with OAEP-SHA256 padding
+• SQLCipher 4.x database encryption
+• No analytics, no tracking, no network calls (except Tor for Private Share)
+• All data stored locally and encrypted
+
+This app is open source and licensed under MIT.
