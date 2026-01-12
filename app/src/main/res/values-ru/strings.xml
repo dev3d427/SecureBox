@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SecureBox</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_crypto">Крипто</string>
+    <string name="tab_security">Безопасность</string>
+    <string name="tab_media">Медиа</string>
+    <string name="tab_privacy">Приватность</string>
+    <string name="tab_settings">Настройки</string>
+
+    <!-- Navigation -->
+    <string name="back">Назад</string>
+    <string name="settings">Настройки</string>
+
+    <!-- Home Screen -->
+    <string name="text_encryption">Шифрование текста</string>
+    <string name="text_encryption_desc">Шифрование AES-256 и RSA</string>
+    <string name="file_encryption">Шифрование файлов</string>
+    <string name="file_encryption_desc">Шифрование и дешифрование файлов</string>
+    <string name="hash_generator">Генератор хешей</string>
+    <string name="hash_generator_desc">SHA-256, SHA-512, MD5</string>
+    <string name="qr_code">QR-код</string>
+    <string name="qr_code_desc">Создание и сканирование QR-кодов</string>
+    <string name="password_generator">Генератор паролей</string>
+    <string name="password_generator_desc">Создание надёжных паролей</string>
+    <string name="secure_vault">Хранилище паролей</string>
+    <string name="secure_vault_desc">Зашифрованное хранение паролей</string>
+
+    <!-- Password Generator -->
+    <string name="length">Длина</string>
+    <string name="characters">символов</string>
+    <string name="character_sets">Наборы символов</string>
+    <string name="uppercase">Заглавные (A-Z)</string>
+    <string name="lowercase">Строчные (a-z)</string>
+    <string name="digits">Цифры (0-9)</string>
+    <string name="symbols">Символы (!@#$%)</string>
+    <string name="exclude_similar">Исключить похожие (0O, 1lI)</string>
+    <string name="presets">Предустановки</string>
+    <string name="pin">PIN</string>
+    <string name="passphrase">Парольная фраза</string>
+    <string name="complex">Сложный</string>
+    <string name="generate">СОЗДАТЬ</string>
+    <string name="copied">Скопировано!</string>
+    <string name="entropy_bits">%1$.1f бит энтропии</string>
+
+    <!-- Password Strength -->
+    <string name="strength_weak">Слабый</string>
+    <string name="strength_fair">Средний</string>
+    <string name="strength_strong">Сильный</string>
+    <string name="strength_very_strong">Очень сильный</string>
+
+    <!-- Text Encryption Screen -->
+    <string name="enter_text">Введите текст для шифрования</string>
+    <string name="text_to_encrypt_decrypt">Текст для шифрования/расшифрования</string>
+    <string name="password">Пароль</string>
+    <string name="encrypt">Зашифровать</string>
+    <string name="decrypt">Расшифровать</string>
+    <string name="encrypted_result">Зашифрованный результат</string>
+    <string name="decrypted_result">Расшифрованный результат</string>
+    <string name="result">Результат</string>
+    <string name="aes_encryption">Шифрование AES</string>
+    <string name="rsa_encryption">Шифрование RSA</string>
+    <string name="generate_keys">Создать ключи</string>
+    <string name="generate_key_pair">Создать пару ключей</string>
+    <string name="key_pair_generated">Пара ключей создана!</string>
+    <string name="public_key">Открытый ключ</string>
+    <string name="private_key">Закрытый ключ</string>
+    <string name="public_key_for_encryption">Открытый ключ (для шифрования)</string>
+    <string name="private_key_for_decryption">Закрытый ключ (для расшифрования)</string>
+    <string name="password_required">Требуется пароль</string>
+    <string name="public_key_required">Требуется открытый ключ</string>
+    <string name="private_key_required">Требуется закрытый ключ</string>
+
+    <!-- File Encryption Screen -->
+    <string name="select_file">Выбрать файл</string>
+    <string name="selected_file">Выбранный файл</string>
+    <string name="tap_to_choose">Нажмите для выбора файла</string>
+    <string name="encryption_password">Пароль шифрования</string>
+    <string name="processing">Обработка...</string>
+    <string name="file_encrypted">Файл успешно зашифрован!</string>
+    <string name="file_decrypted">Файл успешно расшифрован!</string>
+    <string name="encryption_failed">Ошибка шифрования</string>
+    <string name="decryption_failed">Ошибка расшифрования</string>
+    <string name="low_storage_warning">Мало места! Доступно только %1$s</string>
+    <string name="computing_hash">Вычисление хеша...</string>
+    <string name="password_hint_optional">Подсказка к паролю (необязательно)</string>
+    <string name="password_hint_placeholder">напр.: Любимый фильм + год рождения</string>
+    <string name="password_hint_info">Хранится незашифрованным, помогает вспомнить пароль</string>
+    <string name="password_hint_label">Подсказка к паролю</string>
+    <string name="batch_mode">Пакетный режим</string>
+    <string name="select_files">Выбрать файлы</string>
+    <string name="files_selected">Выбрано файлов: %1$d</string>
+    <string name="tap_to_choose_multiple">Нажмите для множественного выбора</string>
+    <string name="encrypt_all">Зашифровать все</string>
+    <string name="batch_progress">Файл %1$d из %2$d</string>
+    <string name="batch_completed">%1$d файлов успешно зашифровано</string>
+    <string name="batch_completed_with_errors">%1$d успешно, %2$d с ошибками</string>
+    <string name="decrypt_all">Расшифровать все</string>
+    <string name="batch_decrypt_completed">%1$d файлов успешно расшифровано</string>
+    <string name="batch_decrypt_completed_with_errors">%1$d расшифровано, %2$d с ошибками</string>
+
+    <!-- Hash Screen -->
+    <string name="text_to_hash">Текст для хеширования</string>
+    <string name="hash_file">Хешировать файл</string>
+    <string name="algorithm">Алгоритм</string>
+    <string name="select_algorithm">Выбрать алгоритм</string>
+    <string name="generate_hash">Создать хеш</string>
+    <string name="hash_result">Результат хеширования</string>
+    <string name="hash_copied">Хеш скопирован</string>
+    <string name="compare_hash">Сравнить хеш</string>
+    <string name="hash_to_compare">Хеш для сравнения</string>
+    <string name="hashes_match">Хеши совпадают!</string>
+    <string name="hashes_dont_match">Хеши не совпадают</string>
+
+    <!-- QR Code Screen -->
+    <string name="generate_qr_tab">Создать</string>
+    <string name="scan_qr_tab">Сканировать</string>
+    <string name="text_or_url_to_encode">Текст или URL для кодирования</string>
+    <string name="text_for_qr">Текст для QR-кода</string>
+    <string name="generate_qr_code">Создать QR-код</string>
+    <string name="generate_qr">Создать QR</string>
+    <string name="share">Поделиться</string>
+    <string name="save">Сохранить</string>
+    <string name="save_qr">Сохранить QR</string>
+    <string name="share_qr">Поделиться QR</string>
+    <string name="qr_saved">QR-код сохранён!</string>
+    <string name="saved_to">Сохранено в %1$s</string>
+    <string name="failed_to_share">Ошибка при отправке: %1$s</string>
+    <string name="failed_to_save">Ошибка при сохранении: %1$s</string>
+    <string name="failed_to_generate_qr">Не удалось создать QR-код</string>
+    <string name="qr_tip">Совет: Вы можете закодировать зашифрованный текст для безопасной передачи через QR-код.</string>
+    <string name="scanned_result">Результат сканирования</string>
+    <string name="point_camera_at_qr">Наведите камеру на QR-код</string>
+    <string name="camera_permission_required">Требуется разрешение камеры</string>
+    <string name="camera_permission_desc">Доступ к камере необходим для сканирования QR-кодов</string>
+    <string name="grant_permission">Разрешить</string>
+
+    <!-- Vault Screen -->
+    <string name="enter_master_password">Введите мастер-пароль</string>
+    <string name="vault_encrypted">Ваше хранилище зашифровано AES-256</string>
+    <string name="master_password">Мастер-пароль</string>
+    <string name="unlock_vault">Разблокировать хранилище</string>
+    <string name="lock_vault">Заблокировать хранилище</string>
+    <string name="search">Поиск...</string>
+    <string name="all">Все</string>
+    <string name="no_entries">Записей пока нет</string>
+    <string name="tap_to_add">Нажмите + чтобы добавить первую запись</string>
+    <string name="add_entry">Добавить запись</string>
+    <string name="title">Название</string>
+    <string name="content_encrypted">Содержимое (будет зашифровано)</string>
+    <string name="category">Категория</string>
+    <string name="add">Добавить</string>
+    <string name="cancel">Отмена</string>
+    <string name="cancelled">Отменено</string>
+    <string name="copy">Копировать</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_entry">Удалить запись?</string>
+    <string name="delete_confirm">Вы уверены, что хотите удалить \'%1$s\'?</string>
+    <string name="copied_to_clipboard">Скопировано в буфер обмена</string>
+    <string name="failed_unlock">Не удалось разблокировать хранилище</string>
+    <string name="password_min_length">Пароль должен содержать минимум 4 символа</string>
+
+    <!-- Vault Categories -->
+    <string name="category_passwords">Пароли</string>
+    <string name="category_api_keys">API-ключи</string>
+    <string name="category_licenses">Лицензии</string>
+    <string name="category_notes">Заметки</string>
+    <string name="category_crypto">Крипто-ключи</string>
+    <string name="category_2fa">2FA-коды</string>
+
+    <!-- TOTP -->
+    <string name="totp_issuer">Сервис</string>
+    <string name="totp_account">Аккаунт</string>
+    <string name="totp_secret">Секретный ключ</string>
+    <string name="category_general">Общее</string>
+
+    <!-- Vault Setup -->
+    <string name="create_master_password">Создать мастер-пароль</string>
+    <string name="master_password_desc">Этот пароль защищает все ваши данные в хранилище</string>
+    <string name="master_password_warning">Запомните этот пароль! Его нельзя восстановить.</string>
+    <string name="confirm_password">Подтвердите пароль</string>
+    <string name="passwords_dont_match">Пароли не совпадают</string>
+    <string name="create_vault">Создать хранилище</string>
+
+    <!-- Vault Reset -->
+    <string name="forgot_password">Забыли пароль?</string>
+    <string name="reset_vault">Сбросить хранилище</string>
+    <string name="reset_vault_warning">ВНИМАНИЕ: Все сохранённые данные будут безвозвратно удалены!</string>
+    <string name="reset">Сбросить</string>
+
+    <!-- Change Password -->
+    <string name="change_password">Изменить пароль</string>
+    <string name="current_password">Текущий пароль</string>
+    <string name="new_password">Новый пароль</string>
+    <string name="confirm_new_password">Подтвердите новый пароль</string>
+    <string name="password_changed">Пароль успешно изменён</string>
+    <string name="wrong_password">Неверный пароль</string>
+
+    <!-- Brute Force Protection -->
+    <string name="too_many_attempts_wait">Слишком много попыток. Подождите %1$d секунд.</string>
+    <string name="failed_attempts_count">%1$d неудачных попыток</string>
+    <string name="locked_seconds">Заблокировано (%1$d с)</string>
+
+    <!-- Settings Screen -->
+    <string name="general">ОБЩИЕ</string>
+    <string name="language">Язык</string>
+    <string name="select_language">Выбрать язык</string>
+    <string name="feedback">Обратная связь</string>
+    <string name="feedback_desc">Отправить предложения или сообщить о проблемах</string>
+    <string name="feedback_attach_logs">Прикрепить логи?</string>
+    <string name="feedback_attach_logs_desc">Прикрепить логи отладки для анализа проблем</string>
+    <string name="with_logs">С логами</string>
+    <string name="without_logs">Без логов</string>
+    <string name="no_email_app">Почтовое приложение не найдено</string>
+    <string name="about">О ПРИЛОЖЕНИИ</string>
+    <string name="version">Версия</string>
+    <string name="build">Сборка</string>
+    <string name="release">Релиз</string>
+    <string name="security">БЕЗОПАСНОСТЬ</string>
+    <string name="screenshot_blocking">Блокировка снимков</string>
+    <string name="screenshot_blocking_desc">Запретить снимки и запись экрана</string>
+    <string name="clipboard_auto_clear">Очистка буфера</string>
+    <string name="clipboard_auto_clear_desc">Очистить буфер после копирования</string>
+    <string name="clipboard_clear_off">Выкл</string>
+    <string name="clipboard_clear_seconds">%1$d секунд</string>
+    <string name="clipboard_clear_1_minute">1 минута</string>
+    <string name="clipboard_clear_minutes">%1$d минут</string>
+    <string name="military_grade">Шифрование военного класса</string>
+    <string name="iterations">100 000 итераций</string>
+    <string name="argon2id_params">64 МиБ памяти, 3 итерации</string>
+    <string name="encrypted_database">Зашифрованная база данных</string>
+
+    <!-- Debug Logging -->
+    <string name="debugging">ОТЛАДКА</string>
+    <string name="debug_mode">Режим отладки</string>
+    <string name="debug_mode_desc">Включить подробное логирование</string>
+    <string name="export_logs">Экспорт логов</string>
+    <string name="export_logs_desc">Поделиться файлом логов для поддержки</string>
+    <string name="clear_logs">Очистить логи</string>
+    <string name="clear_logs_desc">Удалить все файлы логов</string>
+    <string name="log_size">Размер логов</string>
+    <string name="clear_logs_confirm">Очистить все логи?</string>
+    <string name="clear_logs_message">Это навсегда удалит все данные журнала. Действие нельзя отменить.</string>
+    <string name="clear">Очистить</string>
+    <string name="logs_cleared">Логи очищены</string>
+    <string name="no_logs">Логи недоступны</string>
+    <string name="share_logs">Поделиться логами SecureBox</string>
+    <string name="auto_delete_logs">Автоудаление логов</string>
+    <string name="auto_delete_logs_desc">Автоматически удалять логи через</string>
+    <string name="days_format">%1$d дней</string>
+    <string name="one_day">1 день</string>
+
+    <!-- Security Warnings -->
+    <string name="security_warning_title">Предупреждение безопасности</string>
+    <string name="security_warning_message">На этом устройстве обнаружены потенциальные угрозы безопасности. Данные вашего хранилища могут быть под угрозой.</string>
+    <string name="threat_root">Устройство с root-доступом</string>
+    <string name="threat_frida">Обнаружен инструмент отладки (Frida)</string>
+    <string name="threat_emulator">Запуск на эмуляторе</string>
+    <string name="threat_debuggable">Приложение отлаживаемо</string>
+    <string name="understood">Понятно</string>
+
+    <!-- Vault Backup & Recovery -->
+    <string name="vault_settings">Настройки хранилища</string>
+    <string name="export_backup">Экспорт резервной копии</string>
+    <string name="export_backup_desc">Сохранить зашифрованную копию</string>
+    <string name="import_backup">Импорт резервной копии</string>
+    <string name="import_backup_desc_short">Восстановить из файла резервной копии</string>
+    <string name="backup_exported">Экспорт резервной копии хранилища</string>
+    <string name="backup_failed">Ошибка экспорта</string>
+    <string name="backup_imported">Резервная копия успешно импортирована</string>
+    <string name="import_failed">Ошибка импорта</string>
+    <string name="import_backup_desc">Введите пароль файла резервной копии для импорта.</string>
+    <string name="import_warning">Это заменит ваши текущие данные хранилища!</string>
+    <string name="backup_password">Пароль резервной копии</string>
+    <string name="import_action">Импортировать</string>
+    <string name="database_size">Размер базы данных</string>
+    <string name="close">Закрыть</string>
+    <string name="next">Далее</string>
+
+    <!-- Vault Settings Screen -->
+    <string name="security_section">БЕЗОПАСНОСТЬ</string>
+    <string name="backup_section">РЕЗЕРВНОЕ КОПИРОВАНИЕ</string>
+    <string name="info_section">ИНФОРМАЦИЯ</string>
+    <string name="auto_lock_timeout">Автоблокировка</string>
+    <string name="auto_lock_timeout_desc">Блокировать хранилище после бездействия</string>
+    <string name="auto_lock_never">Никогда</string>
+    <string name="auto_lock_1min">1 минута</string>
+    <string name="auto_lock_5min">5 минут</string>
+    <string name="auto_lock_15min">15 минут</string>
+    <string name="auto_lock_30min">30 минут</string>
+    <string name="lock_on_background">Блокировать при переключении</string>
+    <string name="lock_on_background_desc">Блокировать хранилище когда приложение сворачивается</string>
+
+    <!-- Password Generator Dialog -->
+    <string name="apply">Применить</string>
+
+    <!-- Recovery Phrase -->
+    <string name="recovery_phrase_title">Фраза восстановления</string>
+    <string name="recovery_phrase_desc">Запишите эти 12 слов по порядку. Они могут восстановить ваше хранилище если вы забудете пароль.</string>
+    <string name="recovery_phrase_warning">Никогда не делитесь этой фразой! Любой с ней может получить доступ к вашему хранилищу.</string>
+    <string name="i_have_written_down">Я записал фразу</string>
+    <string name="verify_phrase_title">Проверка фразы</string>
+    <string name="verify_phrase_desc">Введите недостающие слова чтобы подтвердить что вы правильно сохранили фразу.</string>
+    <string name="word_number">Слово #%1$d</string>
+    <string name="words_dont_match">Слова не совпадают</string>
+    <string name="enter_recovery_phrase">Введите фразу восстановления</string>
+    <string name="enter_all_12_words">Введите все 12 слов вашей фразы восстановления</string>
+    <string name="recovery_phrase_invalid">Фраза восстановления недействительна</string>
+    <string name="dont_have_phrase">У меня нет моей фразы</string>
+    <string name="set_new_password">Установить новый пароль</string>
+    <string name="phrase_verified_set_password">Фраза подтверждена! Установите новый пароль для вашего хранилища.</string>
+    <string name="verify">Проверить</string>
+    <string name="recover_vault">Восстановить хранилище</string>
+
+    <!-- App Lock -->
+    <string name="app_lock">Блокировка приложения</string>
+    <string name="app_lock_desc">Требуется пароль для открытия приложения</string>
+    <string name="app_locked">Приложение заблокировано</string>
+    <string name="enter_app_password">Введите пароль приложения для продолжения</string>
+    <string name="app_password">Пароль приложения</string>
+    <string name="set_app_password">Установить пароль приложения</string>
+    <string name="change_app_password">Изменить пароль приложения</string>
+    <string name="remove_app_password">Удалить пароль приложения</string>
+    <string name="confirm_app_password">Подтвердите пароль приложения</string>
+    <string name="app_password_set">Пароль приложения успешно установлен</string>
+    <string name="app_password_changed">Пароль приложения успешно изменен</string>
+    <string name="app_password_removed">Пароль приложения удален</string>
+    <string name="unlock">Разблокировать</string>
+    <string name="enabled">Включено</string>
+    <string name="disabled">Отключено</string>
+    <string name="enter_current_password_to_remove">Введите текущий пароль для удаления блокировки</string>
+    <string name="remove">Удалить</string>
+
+    <!-- Auto-Backup -->
+    <string name="auto_backup_section">АВТО-БЭКАП</string>
+    <string name="auto_backup_enabled">Автоматический бэкап</string>
+    <string name="auto_backup_enabled_desc">Создавать бэкапы через регулярные интервалы</string>
+    <string name="backup_interval">Интервал бэкапа</string>
+    <string name="interval_daily">Ежедневно</string>
+    <string name="interval_weekly">Еженедельно</string>
+    <string name="interval_monthly">Ежемесячно</string>
+    <string name="backup_retention">Хранить старые бэкапы</string>
+    <string name="retention_count">%1$d бэкапов</string>
+    <string name="last_backup">Последний бэкап</string>
+    <string name="next_backup">Следующий бэкап</string>
+    <string name="saved_backups">Сохраненные бэкапы</string>
+    <string name="backup_now">Создать бэкап сейчас</string>
+    <string name="backup_created">Бэкап успешно создан</string>
+    <string name="never">Никогда</string>
+    <string name="grant_storage_permission">Нажмите, чтобы разрешить доступ к хранилищу</string>
+
+    <!-- Biometric -->
+    <string name="biometric_unlock">Биометрическая разблокировка</string>
+    <string name="biometric_unlock_desc">Использовать отпечаток или лицо для разблокировки</string>
+    <string name="biometric_title">Разблокировать SecureBox</string>
+    <string name="biometric_subtitle">Использовать биометрию для разблокировки</string>
+    <string name="use_biometric">Использовать биометрию</string>
+    <string name="use_password">Использовать пароль</string>
+    <string name="biometric_not_available">Биометрия недоступна на этом устройстве</string>
+    <string name="biometric_not_enrolled">Биометрия не настроена. Настройте в параметрах устройства.</string>
+
+    <!-- Private Notes -->
+    <string name="secure_notes">Приватные заметки</string>
+    <string name="secure_notes_desc">Зашифрованные Markdown заметки</string>
+    <string name="add_note">Добавить заметку</string>
+    <string name="edit_note">Редактировать заметку</string>
+    <string name="note_title">Название заметки</string>
+    <string name="note_content">Содержание заметки</string>
+    <string name="folder">Папка</string>
+    <string name="new_folder">Новая папка</string>
+    <string name="pin_note">Закрепить заметку</string>
+    <string name="unpin_note">Открепить заметку</string>
+    <string name="delete_note">Удалить заметку</string>
+    <string name="delete_note_confirm">Вы уверены, что хотите удалить эту заметку?</string>
+    <string name="note_deleted">Заметка удалена</string>
+    <string name="note_saved">Заметка сохранена</string>
+    <string name="no_notes">Пока нет заметок</string>
+    <string name="tap_to_add_note">Нажмите + чтобы создать первую заметку</string>
+    <string name="search_notes">Поиск заметок...</string>
+    <string name="markdown_preview">Предпросмотр</string>
+    <string name="markdown_edit">Редактировать</string>
+
+    <!-- EXIF Viewer -->
+    <string name="exif_viewer">Просмотр EXIF</string>
+    <string name="exif_viewer_desc">Просмотр и редактирование метаданных изображений</string>
+    <string name="select_image">Выбрать изображение</string>
+    <string name="select_image_hint">Выберите изображение для просмотра его метаданных</string>
+    <string name="no_exif_data">Данные EXIF не найдены</string>
+    <string name="no_metadata_found">Метаданные не найдены</string>
+    <string name="strip_metadata">Удалить метаданные</string>
+    <string name="strip_metadata_confirm">Будет создана копия изображения без метаданных. Оригинал не будет изменён.</string>
+    <string name="strip_all_metadata">Удалить все метаданные</string>
+    <string name="metadata_stripped">Метаданные успешно удалены</string>
+    <string name="strip_failed">Не удалось удалить метаданные</string>
+    <string name="strip_and_share">Удалить и поделиться</string>
+    <string name="strip_and_save">Удалить и сохранить</string>
+    <string name="gps_location">GPS координаты</string>
+    <string name="camera_info">Информация о камере</string>
+    <string name="date_taken">Дата съёмки</string>
+    <string name="image_dimensions">Размеры</string>
+    <string name="remove_tag">Удалить</string>
+    <string name="exif_warning">Некоторые изображения содержат данные о местоположении и личную информацию. Удалите метаданные перед отправкой.</string>
+    <string name="gps_warning_title">Обнаружены данные о местоположении</string>
+    <string name="gps_warning_message">Это изображение содержит GPS-координаты, показывающие место съёмки.</string>
+    <string name="category_camera">Камера</string>
+    <string name="category_image">Изображение</string>
+    <string name="category_gps">Местоположение</string>
+    <string name="category_date">Дата/Время</string>
+    <string name="category_other">Прочее</string>
+
+    <!-- App Updates -->
+    <string name="check_for_updates">Проверить обновления</string>
+    <string name="checking_updates">Проверка…</string>
+    <string name="up_to_date">Приложение обновлено</string>
+    <string name="update_available">Доступна версия %1$s</string>
+    <string name="update_available_title">Доступно обновление</string>
+    <string name="new_version_available">Доступна новая версия %1$s</string>
+    <string name="current_version">Текущая версия: %1$s</string>
+    <string name="whats_new">Что нового</string>
+    <string name="download_size">Размер загрузки: %1$s</string>
+    <string name="download_and_install">Скачать и установить</string>
+    <string name="downloading_update">Загрузка… %1$d%%</string>
+    <string name="installing_update">Установка…</string>
+    <string name="update_check_failed">Ошибка проверки обновлений</string>
+    <string name="later">Позже</string>
+    <string name="permission_required">Требуется разрешение</string>
+    <string name="install_permission_desc">SecureBox требуется разрешение на установку обновлений. Пожалуйста, включите \"Разрешить из этого источника\" в настройках.</string>
+    <string name="open_settings">Открыть настройки</string>
+
+    <!-- Additional UI strings -->
+    <string name="note_empty">Заметка пуста</string>
+    <string name="note_save_failed">Не удалось сохранить</string>
+    <string name="exif_saved">Сохранено</string>
+    <string name="exif_failed">Ошибка</string>
+    <string name="notification_permission_required">Для фонового хостинга требуется разрешение на уведомления</string>
+    <string name="please_select_files">Сначала выберите файлы</string>
+    <string name="downloaded_to_downloads">Загружено в папку Загрузки</string>
+    <string name="invalid_link_or_code">Неверная ссылка или код</string>
+    <string name="share_failed">Не удалось поделиться</string>
+    <string name="failed_to_share_logs">Не удалось поделиться логами</string>
+</resources>

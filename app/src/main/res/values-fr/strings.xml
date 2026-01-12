@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SecureBox</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_crypto">Crypto</string>
+    <string name="tab_security">Sécurité</string>
+    <string name="tab_media">Médias</string>
+    <string name="tab_privacy">Vie privée</string>
+    <string name="tab_settings">Paramètres</string>
+
+    <!-- Navigation -->
+    <string name="back">Retour</string>
+    <string name="settings">Paramètres</string>
+
+    <!-- Home Screen -->
+    <string name="text_encryption">Chiffrement de texte</string>
+    <string name="text_encryption_desc">Chiffrement AES-256 &amp; RSA</string>
+    <string name="file_encryption">Chiffrement de fichiers</string>
+    <string name="file_encryption_desc">Chiffrer et déchiffrer des fichiers</string>
+    <string name="hash_generator">Générateur de hash</string>
+    <string name="hash_generator_desc">SHA-256, SHA-512, MD5</string>
+    <string name="qr_code">Code QR</string>
+    <string name="qr_code_desc">Générer &amp; scanner des codes QR</string>
+    <string name="password_generator">Générateur de mot de passe</string>
+    <string name="password_generator_desc">Créer des mots de passe sécurisés</string>
+    <string name="secure_vault">Coffre-fort</string>
+    <string name="secure_vault_desc">Stockage de mots de passe chiffré</string>
+
+    <!-- Password Generator -->
+    <string name="length">Longueur</string>
+    <string name="characters">caractères</string>
+    <string name="character_sets">Jeux de caractères</string>
+    <string name="uppercase">Majuscules (A-Z)</string>
+    <string name="lowercase">Minuscules (a-z)</string>
+    <string name="digits">Chiffres (0-9)</string>
+    <string name="symbols">Symboles (!@#$%)</string>
+    <string name="exclude_similar">Exclure similaires (0O, 1lI)</string>
+    <string name="presets">Préréglages</string>
+    <string name="pin">PIN</string>
+    <string name="passphrase">Phrase secrète</string>
+    <string name="complex">Complexe</string>
+    <string name="generate">GÉNÉRER</string>
+    <string name="copied">Copié!</string>
+    <string name="entropy_bits">%1$.1f bits d\'entropie</string>
+
+    <!-- Password Strength -->
+    <string name="strength_weak">Faible</string>
+    <string name="strength_fair">Moyen</string>
+    <string name="strength_strong">Fort</string>
+    <string name="strength_very_strong">Très fort</string>
+
+    <!-- Text Encryption Screen -->
+    <string name="enter_text">Entrez le texte à chiffrer</string>
+    <string name="text_to_encrypt_decrypt">Texte à chiffrer/déchiffrer</string>
+    <string name="password">Mot de passe</string>
+    <string name="encrypt">Chiffrer</string>
+    <string name="decrypt">Déchiffrer</string>
+    <string name="encrypted_result">Résultat chiffré</string>
+    <string name="decrypted_result">Résultat déchiffré</string>
+    <string name="result">Résultat</string>
+    <string name="aes_encryption">Chiffrement AES</string>
+    <string name="rsa_encryption">Chiffrement RSA</string>
+    <string name="generate_keys">Générer les clés</string>
+    <string name="generate_key_pair">Générer la paire de clés</string>
+    <string name="key_pair_generated">Paire de clés générée!</string>
+    <string name="public_key">Clé publique</string>
+    <string name="private_key">Clé privée</string>
+    <string name="public_key_for_encryption">Clé publique (pour chiffrement)</string>
+    <string name="private_key_for_decryption">Clé privée (pour déchiffrement)</string>
+    <string name="password_required">Mot de passe requis</string>
+    <string name="public_key_required">Clé publique requise</string>
+    <string name="private_key_required">Clé privée requise</string>
+
+    <!-- File Encryption Screen -->
+    <string name="select_file">Sélectionner un fichier</string>
+    <string name="selected_file">Fichier sélectionné</string>
+    <string name="tap_to_choose">Appuyez pour choisir un fichier</string>
+    <string name="encryption_password">Mot de passe de chiffrement</string>
+    <string name="processing">Traitement...</string>
+    <string name="file_encrypted">Fichier chiffré avec succès!</string>
+    <string name="file_decrypted">Fichier déchiffré avec succès!</string>
+    <string name="encryption_failed">Échec du chiffrement</string>
+    <string name="decryption_failed">Échec du déchiffrement</string>
+    <string name="low_storage_warning">Stockage faible! Seulement %1$s disponible</string>
+    <string name="computing_hash">Calcul du hash...</string>
+    <string name="password_hint_optional">Indice de mot de passe (optionnel)</string>
+    <string name="password_hint_placeholder">ex: Film préféré + année de naissance</string>
+    <string name="password_hint_info">Stocké non chiffré, aide à se souvenir</string>
+    <string name="password_hint_label">Indice de mot de passe</string>
+    <string name="batch_mode">Mode par lot</string>
+    <string name="select_files">Sélectionner des fichiers</string>
+    <string name="files_selected">%1$d fichiers sélectionnés</string>
+    <string name="tap_to_choose_multiple">Appuyez pour sélection multiple</string>
+    <string name="encrypt_all">Tout chiffrer</string>
+    <string name="batch_progress">Fichier %1$d sur %2$d</string>
+    <string name="batch_completed">%1$d fichiers chiffrés avec succès</string>
+    <string name="batch_completed_with_errors">%1$d réussis, %2$d échoués</string>
+    <string name="decrypt_all">Tout déchiffrer</string>
+    <string name="batch_decrypt_completed">%1$d fichiers déchiffrés avec succès</string>
+    <string name="batch_decrypt_completed_with_errors">%1$d déchiffrés, %2$d échoués</string>
+
+    <!-- Hash Screen -->
+    <string name="text_to_hash">Texte à hacher</string>
+    <string name="hash_file">Hacher un fichier</string>
+    <string name="algorithm">Algorithme</string>
+    <string name="select_algorithm">Sélectionner l\'algorithme</string>
+    <string name="generate_hash">Générer le hash</string>
+    <string name="hash_result">Résultat du hash</string>
+    <string name="hash_copied">Hash copié</string>
+    <string name="compare_hash">Comparer le hash</string>
+    <string name="hash_to_compare">Hash à comparer</string>
+    <string name="hashes_match">Les hashs correspondent!</string>
+    <string name="hashes_dont_match">Les hashs ne correspondent pas</string>
+
+    <!-- QR Code Screen -->
+    <string name="generate_qr_tab">Générer</string>
+    <string name="scan_qr_tab">Scanner</string>
+    <string name="text_or_url_to_encode">Texte ou URL à encoder</string>
+    <string name="text_for_qr">Texte pour le code QR</string>
+    <string name="generate_qr_code">Générer le code QR</string>
+    <string name="generate_qr">Générer QR</string>
+    <string name="share">Partager</string>
+    <string name="save">Enregistrer</string>
+    <string name="save_qr">Enregistrer QR</string>
+    <string name="share_qr">Partager QR</string>
+    <string name="qr_saved">Code QR enregistré!</string>
+    <string name="saved_to">Enregistré dans %1$s</string>
+    <string name="failed_to_share">Échec du partage: %1$s</string>
+    <string name="failed_to_save">Échec de l\'enregistrement: %1$s</string>
+    <string name="failed_to_generate_qr">Échec de la génération du code QR</string>
+    <string name="qr_tip">Astuce: Vous pouvez encoder du texte chiffré pour le partager de manière sécurisée via code QR.</string>
+    <string name="scanned_result">Résultat du scan</string>
+    <string name="point_camera_at_qr">Pointer la caméra vers le code QR</string>
+    <string name="camera_permission_required">Permission caméra requise</string>
+    <string name="camera_permission_desc">L\'accès à la caméra est nécessaire pour scanner les codes QR</string>
+    <string name="grant_permission">Autoriser</string>
+
+    <!-- Vault Screen -->
+    <string name="enter_master_password">Entrez le mot de passe principal</string>
+    <string name="vault_encrypted">Votre coffre est chiffré avec AES-256</string>
+    <string name="master_password">Mot de passe principal</string>
+    <string name="unlock_vault">Déverrouiller le coffre</string>
+    <string name="lock_vault">Verrouiller le coffre</string>
+    <string name="search">Rechercher...</string>
+    <string name="all">Tous</string>
+    <string name="no_entries">Aucune entrée</string>
+    <string name="tap_to_add">Appuyez sur + pour ajouter votre première entrée</string>
+    <string name="add_entry">Ajouter une entrée</string>
+    <string name="title">Titre</string>
+    <string name="content_encrypted">Contenu (sera chiffré)</string>
+    <string name="category">Catégorie</string>
+    <string name="add">Ajouter</string>
+    <string name="cancel">Annuler</string>
+    <string name="cancelled">Annulé</string>
+    <string name="copy">Copier</string>
+    <string name="delete">Supprimer</string>
+    <string name="delete_entry">Supprimer l\'entrée?</string>
+    <string name="delete_confirm">Voulez-vous vraiment supprimer \'%1$s\'?</string>
+    <string name="copied_to_clipboard">Copié dans le presse-papiers</string>
+    <string name="failed_unlock">Échec du déverrouillage du coffre</string>
+    <string name="password_min_length">Le mot de passe doit contenir au moins 4 caractères</string>
+
+    <!-- Vault Categories -->
+    <string name="category_passwords">Mots de passe</string>
+    <string name="category_api_keys">Clés API</string>
+    <string name="category_licenses">Licences</string>
+    <string name="category_notes">Notes</string>
+    <string name="category_crypto">Clés crypto</string>
+    <string name="category_2fa">Codes 2FA</string>
+
+    <!-- TOTP -->
+    <string name="totp_issuer">Service</string>
+    <string name="totp_account">Compte</string>
+    <string name="totp_secret">Clé secrète</string>
+    <string name="category_general">Général</string>
+
+    <!-- Vault Setup -->
+    <string name="create_master_password">Créer mot de passe maître</string>
+    <string name="master_password_desc">Ce mot de passe protège toutes vos données dans le coffre</string>
+    <string name="master_password_warning">Retenez ce mot de passe! Il ne peut pas être récupéré.</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="passwords_dont_match">Les mots de passe ne correspondent pas</string>
+    <string name="create_vault">Créer le coffre</string>
+
+    <!-- Vault Reset -->
+    <string name="forgot_password">Mot de passe oublié?</string>
+    <string name="reset_vault">Réinitialiser le coffre</string>
+    <string name="reset_vault_warning">ATTENTION: Toutes les données stockées seront définitivement supprimées!</string>
+    <string name="reset">Réinitialiser</string>
+
+    <!-- Change Password -->
+    <string name="change_password">Changer le mot de passe</string>
+    <string name="current_password">Mot de passe actuel</string>
+    <string name="new_password">Nouveau mot de passe</string>
+    <string name="confirm_new_password">Confirmer le nouveau mot de passe</string>
+    <string name="password_changed">Mot de passe changé avec succès</string>
+    <string name="wrong_password">Mot de passe incorrect</string>
+
+    <!-- Brute Force Protection -->
+    <string name="too_many_attempts_wait">Trop de tentatives. Attendez %1$d secondes.</string>
+    <string name="failed_attempts_count">%1$d tentatives échouées</string>
+    <string name="locked_seconds">Verrouillé (%1$d s)</string>
+
+    <!-- Settings Screen -->
+    <string name="general">GÉNÉRAL</string>
+    <string name="language">Langue</string>
+    <string name="select_language">Sélectionner la langue</string>
+    <string name="feedback">Feedback</string>
+    <string name="feedback_desc">Envoyer des suggestions ou signaler des problèmes</string>
+    <string name="feedback_attach_logs">Joindre les logs?</string>
+    <string name="feedback_attach_logs_desc">Joindre les logs de débogage pour analyser les problèmes</string>
+    <string name="with_logs">Avec logs</string>
+    <string name="without_logs">Sans logs</string>
+    <string name="no_email_app">Aucune application email trouvée</string>
+    <string name="about">À PROPOS</string>
+    <string name="version">Version</string>
+    <string name="build">Build</string>
+    <string name="release">Release</string>
+    <string name="security">SÉCURITÉ</string>
+    <string name="screenshot_blocking">Blocage des captures</string>
+    <string name="screenshot_blocking_desc">Empêcher les captures et enregistrements d\'écran</string>
+    <string name="clipboard_auto_clear">Effacer le presse-papiers</string>
+    <string name="clipboard_auto_clear_desc">Effacer après copie</string>
+    <string name="clipboard_clear_off">Désactivé</string>
+    <string name="clipboard_clear_seconds">%1$d secondes</string>
+    <string name="clipboard_clear_1_minute">1 minute</string>
+    <string name="clipboard_clear_minutes">%1$d minutes</string>
+    <string name="military_grade">Chiffrement de niveau militaire</string>
+    <string name="iterations">100 000 itérations</string>
+    <string name="argon2id_params">64 Mio mémoire, 3 itérations</string>
+    <string name="encrypted_database">Base de données chiffrée</string>
+
+    <!-- Debug Logging -->
+    <string name="debugging">DÉBOGAGE</string>
+    <string name="debug_mode">Mode débogage</string>
+    <string name="debug_mode_desc">Activer la journalisation détaillée</string>
+    <string name="export_logs">Exporter les logs</string>
+    <string name="export_logs_desc">Partager le fichier de logs pour le support</string>
+    <string name="clear_logs">Effacer les logs</string>
+    <string name="clear_logs_desc">Supprimer tous les fichiers de logs</string>
+    <string name="log_size">Taille des logs</string>
+    <string name="clear_logs_confirm">Effacer tous les logs?</string>
+    <string name="clear_logs_message">Cela supprimera définitivement toutes les données de journalisation. Cette action est irréversible.</string>
+    <string name="clear">Effacer</string>
+    <string name="logs_cleared">Logs effacés</string>
+    <string name="no_logs">Aucun log disponible</string>
+    <string name="share_logs">Partager les logs SecureBox</string>
+    <string name="auto_delete_logs">Suppression auto des logs</string>
+    <string name="auto_delete_logs_desc">Supprimer automatiquement les logs après</string>
+    <string name="days_format">%1$d jours</string>
+    <string name="one_day">1 jour</string>
+
+    <!-- Security Warnings -->
+    <string name="security_warning_title">Avertissement de sécurité</string>
+    <string name="security_warning_message">Des risques de sécurité potentiels ont été détectés sur cet appareil. Vos données du coffre pourraient être en danger.</string>
+    <string name="threat_root">Appareil rooté</string>
+    <string name="threat_frida">Outil d\'instrumentation détecté (Frida)</string>
+    <string name="threat_emulator">Exécution sur émulateur</string>
+    <string name="threat_debuggable">Application débogable</string>
+    <string name="understood">J\'ai compris</string>
+
+    <!-- Vault Backup & Recovery -->
+    <string name="vault_settings">Paramètres du coffre</string>
+    <string name="export_backup">Exporter la sauvegarde</string>
+    <string name="export_backup_desc">Enregistrer la sauvegarde chiffrée</string>
+    <string name="import_backup">Importer une sauvegarde</string>
+    <string name="import_backup_desc_short">Restaurer depuis un fichier de sauvegarde</string>
+    <string name="backup_exported">Exporter la sauvegarde du coffre</string>
+    <string name="backup_failed">Échec de l\'exportation</string>
+    <string name="backup_imported">Sauvegarde importée avec succès</string>
+    <string name="import_failed">Échec de l\'importation</string>
+    <string name="import_backup_desc">Entrez le mot de passe du fichier de sauvegarde pour l\'importer.</string>
+    <string name="import_warning">Cela remplacera vos données actuelles du coffre!</string>
+    <string name="backup_password">Mot de passe de sauvegarde</string>
+    <string name="import_action">Importer</string>
+    <string name="database_size">Taille de la base de données</string>
+    <string name="close">Fermer</string>
+    <string name="next">Suivant</string>
+
+    <!-- Vault Settings Screen -->
+    <string name="security_section">SÉCURITÉ</string>
+    <string name="backup_section">SAUVEGARDE</string>
+    <string name="info_section">INFO</string>
+    <string name="auto_lock_timeout">Verrouillage auto</string>
+    <string name="auto_lock_timeout_desc">Verrouiller le coffre après inactivité</string>
+    <string name="auto_lock_never">Jamais</string>
+    <string name="auto_lock_1min">1 minute</string>
+    <string name="auto_lock_5min">5 minutes</string>
+    <string name="auto_lock_15min">15 minutes</string>
+    <string name="auto_lock_30min">30 minutes</string>
+    <string name="lock_on_background">Verrouiller en arrière-plan</string>
+    <string name="lock_on_background_desc">Verrouiller le coffre quand l\'app passe en arrière-plan</string>
+
+    <!-- Password Generator Dialog -->
+    <string name="apply">Appliquer</string>
+
+    <!-- Recovery Phrase -->
+    <string name="recovery_phrase_title">Phrase de récupération</string>
+    <string name="recovery_phrase_desc">Notez ces 12 mots dans l\'ordre. Ils peuvent récupérer votre coffre si vous oubliez votre mot de passe.</string>
+    <string name="recovery_phrase_warning">Ne partagez jamais cette phrase! Toute personne la possédant peut accéder à votre coffre.</string>
+    <string name="i_have_written_down">J\'ai noté la phrase</string>
+    <string name="verify_phrase_title">Vérifier la phrase</string>
+    <string name="verify_phrase_desc">Entrez les mots manquants pour confirmer que vous avez bien sauvegardé votre phrase.</string>
+    <string name="word_number">Mot #%1$d</string>
+    <string name="words_dont_match">Les mots ne correspondent pas</string>
+    <string name="enter_recovery_phrase">Entrer la phrase de récupération</string>
+    <string name="enter_all_12_words">Entrez les 12 mots de votre phrase de récupération</string>
+    <string name="recovery_phrase_invalid">Phrase de récupération invalide</string>
+    <string name="dont_have_phrase">Je n\'ai pas ma phrase</string>
+    <string name="set_new_password">Définir un nouveau mot de passe</string>
+    <string name="phrase_verified_set_password">Phrase vérifiée! Définissez un nouveau mot de passe pour votre coffre.</string>
+    <string name="verify">Vérifier</string>
+    <string name="recover_vault">Récupérer le coffre</string>
+
+    <!-- App Lock -->
+    <string name="app_lock">Verrouillage de l\'app</string>
+    <string name="app_lock_desc">Mot de passe requis pour ouvrir l\'app</string>
+    <string name="app_locked">App verrouillée</string>
+    <string name="enter_app_password">Entrez votre mot de passe app pour continuer</string>
+    <string name="app_password">Mot de passe app</string>
+    <string name="set_app_password">Définir le mot de passe app</string>
+    <string name="change_app_password">Changer le mot de passe app</string>
+    <string name="remove_app_password">Supprimer le mot de passe app</string>
+    <string name="confirm_app_password">Confirmer le mot de passe app</string>
+    <string name="app_password_set">Mot de passe app défini avec succès</string>
+    <string name="app_password_changed">Mot de passe app changé avec succès</string>
+    <string name="app_password_removed">Mot de passe app supprimé</string>
+    <string name="unlock">Déverrouiller</string>
+    <string name="enabled">Activé</string>
+    <string name="disabled">Désactivé</string>
+    <string name="enter_current_password_to_remove">Entrez votre mot de passe actuel pour supprimer le verrouillage</string>
+    <string name="remove">Supprimer</string>
+
+    <!-- Auto-Backup -->
+    <string name="auto_backup_section">SAUVEGARDE AUTO</string>
+    <string name="auto_backup_enabled">Sauvegarde automatique</string>
+    <string name="auto_backup_enabled_desc">Créer des sauvegardes à intervalles réguliers</string>
+    <string name="backup_interval">Intervalle de sauvegarde</string>
+    <string name="interval_daily">Quotidien</string>
+    <string name="interval_weekly">Hebdomadaire</string>
+    <string name="interval_monthly">Mensuel</string>
+    <string name="backup_retention">Conserver les anciennes sauvegardes</string>
+    <string name="retention_count">%1$d sauvegardes</string>
+    <string name="last_backup">Dernière sauvegarde</string>
+    <string name="next_backup">Prochaine sauvegarde</string>
+    <string name="saved_backups">Sauvegardes enregistrées</string>
+    <string name="backup_now">Sauvegarder maintenant</string>
+    <string name="backup_created">Sauvegarde créée avec succès</string>
+    <string name="never">Jamais</string>
+    <string name="grant_storage_permission">Appuyez pour autoriser l\'accès au stockage</string>
+
+    <!-- Biometric -->
+    <string name="biometric_unlock">Déverrouillage biométrique</string>
+    <string name="biometric_unlock_desc">Utiliser l\'empreinte ou le visage pour déverrouiller</string>
+    <string name="biometric_title">Déverrouiller SecureBox</string>
+    <string name="biometric_subtitle">Utiliser la biométrie pour déverrouiller l\'app</string>
+    <string name="use_biometric">Utiliser la biométrie</string>
+    <string name="use_password">Utiliser le mot de passe</string>
+    <string name="biometric_not_available">Biométrie non disponible sur cet appareil</string>
+    <string name="biometric_not_enrolled">Aucune biométrie configurée. Veuillez configurer dans les paramètres.</string>
+
+    <!-- Private Notes -->
+    <string name="secure_notes">Notes privées</string>
+    <string name="secure_notes_desc">Notes Markdown chiffrées</string>
+    <string name="add_note">Ajouter une note</string>
+    <string name="edit_note">Modifier la note</string>
+    <string name="note_title">Titre de la note</string>
+    <string name="note_content">Contenu de la note</string>
+    <string name="folder">Dossier</string>
+    <string name="new_folder">Nouveau dossier</string>
+    <string name="pin_note">Épingler la note</string>
+    <string name="unpin_note">Détacher la note</string>
+    <string name="delete_note">Supprimer la note</string>
+    <string name="delete_note_confirm">Voulez-vous vraiment supprimer cette note?</string>
+    <string name="note_deleted">Note supprimée</string>
+    <string name="note_saved">Note enregistrée</string>
+    <string name="no_notes">Pas encore de notes</string>
+    <string name="tap_to_add_note">Appuyez sur + pour créer votre première note</string>
+    <string name="search_notes">Rechercher des notes...</string>
+    <string name="markdown_preview">Aperçu</string>
+    <string name="markdown_edit">Modifier</string>
+
+    <!-- EXIF Viewer -->
+    <string name="exif_viewer">Visionneuse EXIF</string>
+    <string name="exif_viewer_desc">Afficher et modifier les métadonnées d\'image</string>
+    <string name="select_image">Sélectionner une image</string>
+    <string name="select_image_hint">Sélectionnez une image pour afficher ses métadonnées</string>
+    <string name="no_exif_data">Aucune donnée EXIF trouvée</string>
+    <string name="no_metadata_found">Aucune métadonnée trouvée</string>
+    <string name="strip_metadata">Supprimer les métadonnées</string>
+    <string name="strip_metadata_confirm">Ceci créera une copie de l\'image sans métadonnées. L\'original ne sera pas modifié.</string>
+    <string name="strip_all_metadata">Supprimer toutes les métadonnées</string>
+    <string name="metadata_stripped">Métadonnées supprimées avec succès</string>
+    <string name="strip_failed">Échec de la suppression des métadonnées</string>
+    <string name="strip_and_share">Supprimer et partager</string>
+    <string name="strip_and_save">Supprimer et enregistrer</string>
+    <string name="gps_location">Localisation GPS</string>
+    <string name="camera_info">Info caméra</string>
+    <string name="date_taken">Date de prise</string>
+    <string name="image_dimensions">Dimensions</string>
+    <string name="remove_tag">Supprimer</string>
+    <string name="exif_warning">Certaines images contiennent des données de localisation et personnelles. Supprimez les métadonnées avant de partager.</string>
+    <string name="gps_warning_title">Données de localisation trouvées</string>
+    <string name="gps_warning_message">Cette image contient des coordonnées GPS qui révèlent où la photo a été prise.</string>
+    <string name="category_camera">Appareil photo</string>
+    <string name="category_image">Image</string>
+    <string name="category_gps">Localisation</string>
+    <string name="category_date">Date/Heure</string>
+    <string name="category_other">Autre</string>
+
+    <!-- App Updates -->
+    <string name="check_for_updates">Vérifier les mises à jour</string>
+    <string name="checking_updates">Vérification…</string>
+    <string name="up_to_date">L\'application est à jour</string>
+    <string name="update_available">Version %1$s disponible</string>
+    <string name="update_available_title">Mise à jour disponible</string>
+    <string name="new_version_available">Une nouvelle version %1$s est disponible</string>
+    <string name="current_version">Version actuelle: %1$s</string>
+    <string name="whats_new">Nouveautés</string>
+    <string name="download_size">Taille du téléchargement: %1$s</string>
+    <string name="download_and_install">Télécharger &amp; installer</string>
+    <string name="downloading_update">Téléchargement… %1$d%%</string>
+    <string name="installing_update">Installation…</string>
+    <string name="update_check_failed">Échec de la vérification</string>
+    <string name="later">Plus tard</string>
+    <string name="permission_required">Autorisation requise</string>
+    <string name="install_permission_desc">SecureBox a besoin de l\'autorisation pour installer les mises à jour. Veuillez activer \"Autoriser depuis cette source\" dans les paramètres.</string>
+    <string name="open_settings">Ouvrir les paramètres</string>
+
+    <!-- Additional UI strings -->
+    <string name="note_empty">La note est vide</string>
+    <string name="note_save_failed">Échec de l\'enregistrement</string>
+    <string name="exif_saved">Enregistré</string>
+    <string name="exif_failed">Échec</string>
+    <string name="notification_permission_required">Autorisation de notification requise pour l\'hébergement en arrière-plan</string>
+    <string name="please_select_files">Veuillez d\'abord sélectionner des fichiers</string>
+    <string name="downloaded_to_downloads">Téléchargé dans le dossier Téléchargements</string>
+    <string name="invalid_link_or_code">Lien ou code invalide</string>
+    <string name="share_failed">Échec du partage</string>
+    <string name="failed_to_share_logs">Échec du partage des logs</string>
+</resources>

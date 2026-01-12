@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SecureBox</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_crypto">Krypto</string>
+    <string name="tab_security">Sicherheit</string>
+    <string name="tab_media">Medien</string>
+    <string name="tab_privacy">Privatsphäre</string>
+    <string name="tab_settings">Einstellungen</string>
+
+    <!-- Navigation -->
+    <string name="back">Zurück</string>
+    <string name="settings">Einstellungen</string>
+
+    <!-- Home Screen -->
+    <string name="text_encryption">Text-Verschlüsselung</string>
+    <string name="text_encryption_desc">AES-256 &amp; RSA Verschlüsselung</string>
+    <string name="file_encryption">Datei-Verschlüsselung</string>
+    <string name="file_encryption_desc">Dateien ver- und entschlüsseln</string>
+    <string name="hash_generator">Hash-Generator</string>
+    <string name="hash_generator_desc">SHA-256, SHA-512, MD5</string>
+    <string name="qr_code">QR-Code</string>
+    <string name="qr_code_desc">QR-Codes erstellen &amp; scannen</string>
+    <string name="password_generator">Passwort-Generator</string>
+    <string name="password_generator_desc">Sichere Passwörter erstellen</string>
+    <string name="secure_vault">Passwort-Tresor</string>
+    <string name="secure_vault_desc">Verschlüsselte Passwort-Speicherung</string>
+
+    <!-- Password Generator -->
+    <string name="length">Länge</string>
+    <string name="characters">Zeichen</string>
+    <string name="character_sets">Zeichensätze</string>
+    <string name="uppercase">Großbuchstaben (A-Z)</string>
+    <string name="lowercase">Kleinbuchstaben (a-z)</string>
+    <string name="digits">Zahlen (0-9)</string>
+    <string name="symbols">Sonderzeichen (!@#$%)</string>
+    <string name="exclude_similar">Ähnliche ausschließen (0O, 1lI)</string>
+    <string name="presets">Voreinstellungen</string>
+    <string name="pin">PIN</string>
+    <string name="passphrase">Passphrase</string>
+    <string name="complex">Komplex</string>
+    <string name="generate">GENERIEREN</string>
+    <string name="copied">Kopiert!</string>
+    <string name="entropy_bits">%1$.1f Bits Entropie</string>
+
+    <!-- Password Strength -->
+    <string name="strength_weak">Schwach</string>
+    <string name="strength_fair">Mittel</string>
+    <string name="strength_strong">Stark</string>
+    <string name="strength_very_strong">Sehr Stark</string>
+
+    <!-- Text Encryption Screen -->
+    <string name="enter_text">Text zum Verschlüsseln eingeben</string>
+    <string name="text_to_encrypt_decrypt">Text zum Ver-/Entschlüsseln</string>
+    <string name="password">Passwort</string>
+    <string name="encrypt">Verschlüsseln</string>
+    <string name="decrypt">Entschlüsseln</string>
+    <string name="encrypted_result">Verschlüsseltes Ergebnis</string>
+    <string name="decrypted_result">Entschlüsseltes Ergebnis</string>
+    <string name="result">Ergebnis</string>
+    <string name="aes_encryption">AES-Verschlüsselung</string>
+    <string name="rsa_encryption">RSA-Verschlüsselung</string>
+    <string name="generate_keys">Schlüssel generieren</string>
+    <string name="generate_key_pair">Schlüsselpaar generieren</string>
+    <string name="key_pair_generated">Schlüsselpaar generiert!</string>
+    <string name="public_key">Öffentlicher Schlüssel</string>
+    <string name="private_key">Privater Schlüssel</string>
+    <string name="public_key_for_encryption">Öffentlicher Schlüssel (zum Verschlüsseln)</string>
+    <string name="private_key_for_decryption">Privater Schlüssel (zum Entschlüsseln)</string>
+    <string name="password_required">Passwort erforderlich</string>
+    <string name="public_key_required">Öffentlicher Schlüssel erforderlich</string>
+    <string name="private_key_required">Privater Schlüssel erforderlich</string>
+
+    <!-- File Encryption Screen -->
+    <string name="select_file">Datei auswählen</string>
+    <string name="selected_file">Ausgewählte Datei</string>
+    <string name="tap_to_choose">Tippen um Datei zu wählen</string>
+    <string name="encryption_password">Verschlüsselungs-Passwort</string>
+    <string name="processing">Verarbeite...</string>
+    <string name="file_encrypted">Datei erfolgreich verschlüsselt!</string>
+    <string name="file_decrypted">Datei erfolgreich entschlüsselt!</string>
+    <string name="encryption_failed">Verschlüsselung fehlgeschlagen</string>
+    <string name="decryption_failed">Entschlüsselung fehlgeschlagen</string>
+    <string name="low_storage_warning">Wenig Speicher! Nur %1$s verfügbar</string>
+    <string name="computing_hash">Hash wird berechnet...</string>
+    <string name="password_hint_optional">Passwort-Hinweis (optional)</string>
+    <string name="password_hint_placeholder">z.B. Lieblingsfilm + Geburtsjahr</string>
+    <string name="password_hint_info">Unverschlüsselt gespeichert, hilft beim Erinnern</string>
+    <string name="password_hint_label">Passwort-Hinweis</string>
+    <string name="batch_mode">Stapelmodus</string>
+    <string name="select_files">Dateien auswählen</string>
+    <string name="files_selected">%1$d Dateien ausgewählt</string>
+    <string name="tap_to_choose_multiple">Tippen für Mehrfachauswahl</string>
+    <string name="encrypt_all">Alle verschlüsseln</string>
+    <string name="batch_progress">Datei %1$d von %2$d</string>
+    <string name="batch_completed">%1$d Dateien erfolgreich verschlüsselt</string>
+    <string name="batch_completed_with_errors">%1$d erfolgreich, %2$d fehlgeschlagen</string>
+    <string name="decrypt_all">Alle entschlüsseln</string>
+    <string name="batch_decrypt_completed">%1$d Dateien erfolgreich entschlüsselt</string>
+    <string name="batch_decrypt_completed_with_errors">%1$d entschlüsselt, %2$d fehlgeschlagen</string>
+
+    <!-- Hash Screen -->
+    <string name="text_to_hash">Text zum Hashen</string>
+    <string name="hash_file">Datei hashen</string>
+    <string name="algorithm">Algorithmus</string>
+    <string name="select_algorithm">Algorithmus wählen</string>
+    <string name="generate_hash">Hash generieren</string>
+    <string name="hash_result">Hash-Ergebnis</string>
+    <string name="hash_copied">Hash kopiert</string>
+    <string name="compare_hash">Hash vergleichen</string>
+    <string name="hash_to_compare">Hash zum Vergleichen</string>
+    <string name="hashes_match">Hashes stimmen überein!</string>
+    <string name="hashes_dont_match">Hashes stimmen nicht überein</string>
+
+    <!-- QR Code Screen -->
+    <string name="generate_qr_tab">Erstellen</string>
+    <string name="scan_qr_tab">Scannen</string>
+    <string name="text_or_url_to_encode">Text oder URL zum Kodieren</string>
+    <string name="text_for_qr">Text für QR-Code</string>
+    <string name="generate_qr_code">QR-Code generieren</string>
+    <string name="generate_qr">QR generieren</string>
+    <string name="share">Teilen</string>
+    <string name="save">Speichern</string>
+    <string name="save_qr">QR speichern</string>
+    <string name="share_qr">QR teilen</string>
+    <string name="qr_saved">QR-Code gespeichert!</string>
+    <string name="saved_to">Gespeichert unter %1$s</string>
+    <string name="failed_to_share">Teilen fehlgeschlagen: %1$s</string>
+    <string name="failed_to_save">Speichern fehlgeschlagen: %1$s</string>
+    <string name="failed_to_generate_qr">QR-Code konnte nicht generiert werden</string>
+    <string name="qr_tip">Tipp: Du kannst verschlüsselten Text als QR-Code teilen.</string>
+    <string name="scanned_result">Scan-Ergebnis</string>
+    <string name="point_camera_at_qr">Kamera auf QR-Code richten</string>
+    <string name="camera_permission_required">Kamera-Berechtigung erforderlich</string>
+    <string name="camera_permission_desc">Kamerazugriff wird zum Scannen von QR-Codes benötigt</string>
+    <string name="grant_permission">Berechtigung erteilen</string>
+
+    <!-- Vault Screen -->
+    <string name="enter_master_password">Master-Passwort eingeben</string>
+    <string name="vault_encrypted">Dein Tresor ist mit AES-256 verschlüsselt</string>
+    <string name="master_password">Master-Passwort</string>
+    <string name="unlock_vault">Tresor entsperren</string>
+    <string name="lock_vault">Tresor sperren</string>
+    <string name="search">Suchen...</string>
+    <string name="all">Alle</string>
+    <string name="no_entries">Noch keine Einträge</string>
+    <string name="tap_to_add">Tippe + um deinen ersten Eintrag hinzuzufügen</string>
+    <string name="add_entry">Eintrag hinzufügen</string>
+    <string name="title">Titel</string>
+    <string name="content_encrypted">Inhalt (wird verschlüsselt)</string>
+    <string name="category">Kategorie</string>
+    <string name="add">Hinzufügen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="cancelled">Abgebrochen</string>
+    <string name="copy">Kopieren</string>
+    <string name="delete">Löschen</string>
+    <string name="delete_entry">Eintrag löschen?</string>
+    <string name="delete_confirm">Bist du sicher, dass du \'%1$s\' löschen möchtest?</string>
+    <string name="copied_to_clipboard">In Zwischenablage kopiert</string>
+    <string name="failed_unlock">Tresor konnte nicht entsperrt werden</string>
+    <string name="password_min_length">Passwort muss mindestens 4 Zeichen haben</string>
+
+    <!-- Vault Categories -->
+    <string name="category_passwords">Passwörter</string>
+    <string name="category_api_keys">API-Schlüssel</string>
+    <string name="category_licenses">Lizenzen</string>
+    <string name="category_notes">Notizen</string>
+    <string name="category_crypto">Krypto-Schlüssel</string>
+    <string name="category_2fa">2FA-Codes</string>
+
+    <!-- TOTP -->
+    <string name="totp_issuer">Dienst</string>
+    <string name="totp_account">Konto</string>
+    <string name="totp_secret">Geheimer Schlüssel</string>
+    <string name="category_general">Allgemein</string>
+
+    <!-- Vault Setup -->
+    <string name="create_master_password">Master-Passwort erstellen</string>
+    <string name="master_password_desc">Dieses Passwort schützt alle Daten in deinem Tresor</string>
+    <string name="master_password_warning">Merke dir dieses Passwort! Es kann nicht wiederhergestellt werden.</string>
+    <string name="confirm_password">Passwort bestätigen</string>
+    <string name="passwords_dont_match">Passwörter stimmen nicht überein</string>
+    <string name="create_vault">Tresor erstellen</string>
+
+    <!-- Vault Reset -->
+    <string name="forgot_password">Passwort vergessen?</string>
+    <string name="reset_vault">Tresor zurücksetzen</string>
+    <string name="reset_vault_warning">WARNUNG: Alle gespeicherten Daten werden unwiderruflich gelöscht!</string>
+    <string name="reset">Zurücksetzen</string>
+
+    <!-- Change Password -->
+    <string name="change_password">Passwort ändern</string>
+    <string name="current_password">Aktuelles Passwort</string>
+    <string name="new_password">Neues Passwort</string>
+    <string name="confirm_new_password">Neues Passwort bestätigen</string>
+    <string name="password_changed">Passwort erfolgreich geändert</string>
+    <string name="wrong_password">Falsches Passwort</string>
+
+    <!-- Brute Force Protection -->
+    <string name="too_many_attempts_wait">Zu viele Versuche. Warte %1$d Sekunden.</string>
+    <string name="failed_attempts_count">%1$d Fehlversuche</string>
+    <string name="locked_seconds">Gesperrt (%1$d s)</string>
+
+    <!-- Settings Screen -->
+    <string name="general">ALLGEMEIN</string>
+    <string name="language">Sprache</string>
+    <string name="select_language">Sprache wählen</string>
+    <string name="feedback">Feedback</string>
+    <string name="feedback_desc">Vorschläge senden oder Probleme melden</string>
+    <string name="feedback_attach_logs">Logs anhängen?</string>
+    <string name="feedback_attach_logs_desc">Debug-Logs anhängen um Probleme zu analysieren</string>
+    <string name="with_logs">Mit Logs</string>
+    <string name="without_logs">Ohne Logs</string>
+    <string name="no_email_app">Keine E-Mail-App gefunden</string>
+    <string name="about">ÜBER</string>
+    <string name="version">Version</string>
+    <string name="build">Build</string>
+    <string name="release">Release</string>
+    <string name="security">SICHERHEIT</string>
+    <string name="screenshot_blocking">Screenshot-Schutz</string>
+    <string name="screenshot_blocking_desc">Screenshots und Bildschirmaufnahmen verhindern</string>
+    <string name="clipboard_auto_clear">Zwischenablage leeren</string>
+    <string name="clipboard_auto_clear_desc">Zwischenablage nach Kopieren leeren</string>
+    <string name="clipboard_clear_off">Aus</string>
+    <string name="clipboard_clear_seconds">%1$d Sekunden</string>
+    <string name="clipboard_clear_1_minute">1 Minute</string>
+    <string name="clipboard_clear_minutes">%1$d Minuten</string>
+    <string name="military_grade">Militärische Verschlüsselung</string>
+    <string name="iterations">100.000 Iterationen</string>
+    <string name="argon2id_params">64 MiB Speicher, 3 Iterationen</string>
+    <string name="encrypted_database">Verschlüsselte Datenbank</string>
+
+    <!-- Debug Logging -->
+    <string name="debugging">DEBUGGING</string>
+    <string name="debug_mode">Debug-Modus</string>
+    <string name="debug_mode_desc">Ausführliche Protokollierung für Fehlerbehebung</string>
+    <string name="export_logs">Logs exportieren</string>
+    <string name="export_logs_desc">Log-Datei für Support teilen</string>
+    <string name="clear_logs">Logs löschen</string>
+    <string name="clear_logs_desc">Alle Log-Dateien löschen</string>
+    <string name="log_size">Log-Größe</string>
+    <string name="clear_logs_confirm">Alle Logs löschen?</string>
+    <string name="clear_logs_message">Dies löscht alle Protokolldaten dauerhaft. Diese Aktion kann nicht rückgängig gemacht werden.</string>
+    <string name="clear">Löschen</string>
+    <string name="logs_cleared">Logs gelöscht</string>
+    <string name="no_logs">Keine Logs vorhanden</string>
+    <string name="share_logs">SecureBox Logs teilen</string>
+    <string name="auto_delete_logs">Logs automatisch löschen</string>
+    <string name="auto_delete_logs_desc">Logs automatisch löschen nach</string>
+    <string name="days_format">%1$d Tagen</string>
+    <string name="one_day">1 Tag</string>
+
+    <!-- Security Warnings -->
+    <string name="security_warning_title">Sicherheitswarnung</string>
+    <string name="security_warning_message">Potenzielle Sicherheitsrisiken wurden auf diesem Gerät erkannt. Deine Tresor-Daten könnten gefährdet sein.</string>
+    <string name="threat_root">Gerät ist gerootet</string>
+    <string name="threat_frida">Instrumentierungs-Tool erkannt (Frida)</string>
+    <string name="threat_emulator">Läuft auf Emulator</string>
+    <string name="threat_debuggable">App ist debuggbar</string>
+    <string name="understood">Verstanden</string>
+
+    <!-- Vault Backup & Recovery -->
+    <string name="vault_settings">Tresor-Einstellungen</string>
+    <string name="export_backup">Backup exportieren</string>
+    <string name="export_backup_desc">Verschlüsseltes Backup speichern oder teilen</string>
+    <string name="import_backup">Backup importieren</string>
+    <string name="import_backup_desc_short">Aus Backup-Datei wiederherstellen</string>
+    <string name="backup_exported">Tresor-Backup exportieren</string>
+    <string name="backup_failed">Backup-Export fehlgeschlagen</string>
+    <string name="backup_imported">Backup erfolgreich importiert</string>
+    <string name="import_failed">Import fehlgeschlagen</string>
+    <string name="import_backup_desc">Gib das Passwort der Backup-Datei ein um sie zu importieren.</string>
+    <string name="import_warning">Dies ersetzt deine aktuellen Tresor-Daten!</string>
+    <string name="backup_password">Backup-Passwort</string>
+    <string name="import_action">Importieren</string>
+    <string name="database_size">Datenbankgröße</string>
+    <string name="close">Schließen</string>
+    <string name="next">Weiter</string>
+
+    <!-- Vault Settings Screen -->
+    <string name="security_section">SICHERHEIT</string>
+    <string name="backup_section">BACKUP</string>
+    <string name="info_section">INFO</string>
+    <string name="auto_lock_timeout">Auto-Sperre</string>
+    <string name="auto_lock_timeout_desc">Tresor nach Inaktivität sperren</string>
+    <string name="auto_lock_never">Nie</string>
+    <string name="auto_lock_1min">1 Minute</string>
+    <string name="auto_lock_5min">5 Minuten</string>
+    <string name="auto_lock_15min">15 Minuten</string>
+    <string name="auto_lock_30min">30 Minuten</string>
+    <string name="lock_on_background">Bei App-Wechsel sperren</string>
+    <string name="lock_on_background_desc">Tresor sperren wenn App in Hintergrund geht</string>
+
+    <!-- Password Generator Dialog -->
+    <string name="apply">Übernehmen</string>
+
+    <!-- Recovery Phrase -->
+    <string name="recovery_phrase_title">Wiederherstellungsphrase</string>
+    <string name="recovery_phrase_desc">Schreibe diese 12 Wörter der Reihe nach auf. Sie können deinen Tresor wiederherstellen falls du dein Passwort vergisst.</string>
+    <string name="recovery_phrase_warning">Teile diese Phrase niemals! Jeder damit kann auf deinen Tresor zugreifen.</string>
+    <string name="i_have_written_down">Ich habe die Phrase aufgeschrieben</string>
+    <string name="verify_phrase_title">Phrase verifizieren</string>
+    <string name="verify_phrase_desc">Gib die fehlenden Wörter ein um zu bestätigen dass du deine Phrase richtig gespeichert hast.</string>
+    <string name="word_number">Wort #%1$d</string>
+    <string name="words_dont_match">Wörter stimmen nicht überein</string>
+    <string name="enter_recovery_phrase">Wiederherstellungsphrase eingeben</string>
+    <string name="enter_all_12_words">Gib alle 12 Wörter deiner Wiederherstellungsphrase ein</string>
+    <string name="recovery_phrase_invalid">Wiederherstellungsphrase ist ungültig</string>
+    <string name="dont_have_phrase">Ich habe meine Phrase nicht</string>
+    <string name="set_new_password">Neues Passwort festlegen</string>
+    <string name="phrase_verified_set_password">Phrase verifiziert! Lege ein neues Passwort für deinen Tresor fest.</string>
+    <string name="verify">Verifizieren</string>
+    <string name="recover_vault">Tresor wiederherstellen</string>
+
+    <!-- App Lock -->
+    <string name="app_lock">App-Sperre</string>
+    <string name="app_lock_desc">Passwort zum Oeffnen der App erforderlich</string>
+    <string name="app_locked">App gesperrt</string>
+    <string name="enter_app_password">Gib dein App-Passwort ein</string>
+    <string name="app_password">App-Passwort</string>
+    <string name="set_app_password">App-Passwort festlegen</string>
+    <string name="change_app_password">App-Passwort aendern</string>
+    <string name="remove_app_password">App-Passwort entfernen</string>
+    <string name="confirm_app_password">App-Passwort bestaetigen</string>
+    <string name="app_password_set">App-Passwort erfolgreich festgelegt</string>
+    <string name="app_password_changed">App-Passwort erfolgreich geaendert</string>
+    <string name="app_password_removed">App-Passwort entfernt</string>
+    <string name="unlock">Entsperren</string>
+    <string name="enabled">Aktiviert</string>
+    <string name="disabled">Deaktiviert</string>
+    <string name="enter_current_password_to_remove">Gib dein aktuelles Passwort ein um die App-Sperre zu entfernen</string>
+    <string name="remove">Entfernen</string>
+
+    <!-- Auto-Backup -->
+    <string name="auto_backup_section">AUTO-BACKUP</string>
+    <string name="auto_backup_enabled">Automatisches Backup</string>
+    <string name="auto_backup_enabled_desc">Erstellt regelmaessig Backups</string>
+    <string name="backup_interval">Backup-Intervall</string>
+    <string name="interval_daily">Taeglich</string>
+    <string name="interval_weekly">Woechentlich</string>
+    <string name="interval_monthly">Monatlich</string>
+    <string name="backup_retention">Alte Backups behalten</string>
+    <string name="retention_count">%1$d Backups</string>
+    <string name="last_backup">Letztes Backup</string>
+    <string name="next_backup">Naechstes Backup</string>
+    <string name="saved_backups">Gespeicherte Backups</string>
+    <string name="backup_now">Jetzt sichern</string>
+    <string name="backup_created">Backup erfolgreich erstellt</string>
+    <string name="never">Nie</string>
+    <string name="grant_storage_permission">Tippen, um Speicherzugriff zu erlauben</string>
+
+    <!-- Biometric -->
+    <string name="biometric_unlock">Biometrische Entsperrung</string>
+    <string name="biometric_unlock_desc">Fingerabdruck oder Gesicht zum Entsperren verwenden</string>
+    <string name="biometric_title">SecureBox entsperren</string>
+    <string name="biometric_subtitle">Biometrie zum Entsperren verwenden</string>
+    <string name="use_biometric">Biometrie verwenden</string>
+    <string name="use_password">Passwort verwenden</string>
+    <string name="biometric_not_available">Biometrie auf diesem Geraet nicht verfuegbar</string>
+    <string name="biometric_not_enrolled">Keine Biometrie eingerichtet. Bitte in den Geraeteeinstellungen einrichten.</string>
+
+    <!-- Private Notes -->
+    <string name="secure_notes">Private Notizen</string>
+    <string name="secure_notes_desc">Verschlüsselte Markdown-Notizen</string>
+    <string name="add_note">Notiz hinzufuegen</string>
+    <string name="edit_note">Notiz bearbeiten</string>
+    <string name="note_title">Notiz-Titel</string>
+    <string name="note_content">Notiz-Inhalt</string>
+    <string name="folder">Ordner</string>
+    <string name="new_folder">Neuer Ordner</string>
+    <string name="pin_note">Notiz anheften</string>
+    <string name="unpin_note">Notiz loslösen</string>
+    <string name="delete_note">Notiz löschen</string>
+    <string name="delete_note_confirm">Möchten Sie diese Notiz wirklich loeschen?</string>
+    <string name="note_deleted">Notiz geloescht</string>
+    <string name="note_saved">Notiz gespeichert</string>
+    <string name="no_notes">Noch keine Notizen</string>
+    <string name="tap_to_add_note">Tippe + um deine erste Notiz zu erstellen</string>
+    <string name="search_notes">Notizen suchen...</string>
+    <string name="markdown_preview">Vorschau</string>
+    <string name="markdown_edit">Bearbeiten</string>
+
+    <!-- EXIF Viewer -->
+    <string name="exif_viewer">EXIF-Betrachter</string>
+    <string name="exif_viewer_desc">Bild-Metadaten anzeigen und bearbeiten</string>
+    <string name="select_image">Bild auswaehlen</string>
+    <string name="select_image_hint">Waehle ein Bild um dessen Metadaten anzuzeigen</string>
+    <string name="no_exif_data">Keine EXIF-Daten gefunden</string>
+    <string name="no_metadata_found">Keine Metadaten gefunden</string>
+    <string name="strip_metadata">Metadaten entfernen</string>
+    <string name="strip_metadata_confirm">Dies erstellt eine Kopie des Bildes ohne Metadaten. Das Original wird nicht veraendert.</string>
+    <string name="strip_all_metadata">Alle Metadaten entfernen</string>
+    <string name="metadata_stripped">Metadaten erfolgreich entfernt</string>
+    <string name="strip_failed">Metadaten konnten nicht entfernt werden</string>
+    <string name="strip_and_share">Entfernen &amp; Teilen</string>
+    <string name="strip_and_save">Entfernen &amp; Speichern</string>
+    <string name="gps_location">GPS-Standort</string>
+    <string name="camera_info">Kamera-Info</string>
+    <string name="date_taken">Aufnahmedatum</string>
+    <string name="image_dimensions">Abmessungen</string>
+    <string name="remove_tag">Entfernen</string>
+    <string name="exif_warning">Einige Bilder enthalten Standort- und persoenliche Daten. Entferne Metadaten vor dem Teilen.</string>
+    <string name="gps_warning_title">Standortdaten gefunden</string>
+    <string name="gps_warning_message">Dieses Bild enthaelt GPS-Koordinaten, die den Aufnahmeort verraten.</string>
+    <string name="category_camera">Kamera</string>
+    <string name="category_image">Bild</string>
+    <string name="category_gps">Standort</string>
+    <string name="category_date">Datum/Zeit</string>
+    <string name="category_other">Sonstiges</string>
+
+    <!-- App Updates -->
+    <string name="check_for_updates">Nach Updates suchen</string>
+    <string name="checking_updates">Pruefe…</string>
+    <string name="up_to_date">App ist aktuell</string>
+    <string name="update_available">Version %1$s verfuegbar</string>
+    <string name="update_available_title">Update verfuegbar</string>
+    <string name="new_version_available">Eine neue Version %1$s ist verfuegbar</string>
+    <string name="current_version">Aktuelle Version: %1$s</string>
+    <string name="whats_new">Neuerungen</string>
+    <string name="download_size">Downloadgroesse: %1$s</string>
+    <string name="download_and_install">Herunterladen &amp; installieren</string>
+    <string name="downloading_update">Lade herunter… %1$d%%</string>
+    <string name="installing_update">Installiere…</string>
+    <string name="update_check_failed">Update-Pruefung fehlgeschlagen</string>
+    <string name="later">Spaeter</string>
+    <string name="permission_required">Berechtigung erforderlich</string>
+    <string name="install_permission_desc">SecureBox benoetigt die Berechtigung zum Installieren von Updates. Bitte aktiviere \"Aus dieser Quelle erlauben\" in den Einstellungen.</string>
+    <string name="open_settings">Einstellungen oeffnen</string>
+
+    <!-- Additional UI strings -->
+    <string name="note_empty">Notiz ist leer</string>
+    <string name="note_save_failed">Speichern fehlgeschlagen</string>
+    <string name="exif_saved">Gespeichert</string>
+    <string name="exif_failed">Fehlgeschlagen</string>
+    <string name="notification_permission_required">Benachrichtigungsberechtigung fuer Hintergrund-Hosting erforderlich</string>
+    <string name="please_select_files">Bitte zuerst Dateien auswaehlen</string>
+    <string name="downloaded_to_downloads">In Downloads-Ordner heruntergeladen</string>
+    <string name="invalid_link_or_code">Ungueltiger Link oder Code</string>
+    <string name="share_failed">Teilen fehlgeschlagen</string>
+    <string name="failed_to_share_logs">Logs teilen fehlgeschlagen</string>
+</resources>
