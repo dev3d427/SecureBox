@@ -1,5 +1,11 @@
 # SecureBox
 
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-green.svg)](https://developer.android.com/about/versions/oreo)
+[![Release](https://img.shields.io/github/v/release/dev3d427/SecureBox?include_prereleases)](https://github.com/dev3d427/SecureBox/releases)
+[![Downloads](https://img.shields.io/github/downloads/dev3d427/SecureBox/total)](https://github.com/dev3d427/SecureBox/releases)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-ff5e5b?logo=ko-fi)](https://ko-fi.com/dev3d427)
+
 A privacy-focused security toolkit for Android.
 
 > **Beta Software** — This application is provided as-is without warranty of any kind.
